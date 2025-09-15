@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timmaraju Sai Satvik — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent-color: #fca311; /* A warm orange/gold accent */
+      --main-bg: #14213d; /* Dark blue background */
+      --card-bg: #2b3a5a; /* Slightly lighter blue for cards */
+      --text-main: #e0e0e0; /* Light grey text */
+      --text-secondary: #bdbdbd; /* Muted grey text */
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: var(--main-bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      margin: 0;
+      padding: 1.5rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .header-section {
+      text-align: center;
+      padding: 2.5rem 0;
+      background-color: var(--card-bg);
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .header-section h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 3.2rem;
+      color: var(--accent-color);
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    .header-section p {
+      font-size: 1.2rem;
+      color: var(--text-secondary);
+      margin-top: 0.75rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      padding: 1.8rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.8rem;
+      color: var(--accent-color);
+      margin-top: 0;
+      margin-bottom: 1.2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 0.5rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    ul li {
+      background-color: #4a5e7b; /* A darker shade for list items */
+      padding: 0.6rem 1.1rem;
+      border-radius: 25px;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      transition: background-color 0.3s ease;
+    }
+
+    ul li:hover {
+      background-color: var(--accent-color);
+      color: var(--main-bg);
+    }
+
+    .project-item {
+      padding: 1.2rem;
+      background-color: #3b4e6b; /* Slightly different background for projects */
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    .project-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-item strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.15rem;
+      color: var(--accent-color);
+      margin-bottom: 0.5rem;
+    }
+
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: #ffd700; /* A brighter gold on hover */
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--text-secondary);
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.9rem;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+          "header header"
+          "about projects"
+          "skills aspirations"
+          "contact contact";
+      }
+
+      .header-section { grid-area: header; }
+      .about-card { grid-area: about; }
+      .projects-card { grid-area: projects; }
+      .skills-card { grid-area: skills; }
+      .aspirations-card { grid-area: aspirations; }
+      .contact-card { grid-area: contact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header-section">
+      <h1>Timmaraju Sai Satvik</h1>
+      <p>[B.Tech 2nd Year]</p>
+    </div>
+
+    <div class="card about-card">
+      <h2>About Me</h2>
+      <p>
+        [I am Satvik, a student at KL University, pursuing my degree in the Computer Science and Engineering (CSE) branch. I am passionate about technology, problem-solving, and exploring innovative ideas in the field of computer science.
+
+
+      </p>
+    </div>
+
+    <div class="card projects-card">
+      <h2>Certifications</h2>
+      <div>
+        <div class="project-item">
+          <strong> Unix WorkBench </strong>
+          <p>Gained hands-on experience with Unix/Linux command-line tools, file system navigation, shell scripting, and process management, improving efficiency and problem-solving skills.</p>
+        </div>
+        <div class="project-item">
+          <strong>Intro to Operating Systems 1: Virtualization</strong>
+          <p>Gained hands-on experience with Unix/Linux command-line tools, file system navigation, shell scripting, and process management, improving efficiency and problem-solving skills.</p>
+        </div>
+        </div>
+    </div>
+
+    <div class="card skills-card">
+      <h2>Skills & Hobbies</h2>
+      <ul>
+        <li>[c,c++/Exploring new technologies and coding challenges]</li>
+        <li>[HTML, CSS, JavaScrip/Building small projects and automations]</li>
+        <li>[MySQL, MongoDB/Reading tech blogs / following latest innovations]</li>
+        <li>[Cricket / Fitness (optional, to show balance)]</li>
+        </ul>
+    </div>
+
+    <div class="card aspirations-card">
+      <h2>My Aspiration (5 Years from Now)</h2>
+      <p>
+        In the next five years, I aspire to become a skilled software engineer, contributing to innovative projects that solve real-world problems. I aim to strengthen my expertise in cutting-edge technologies, develop scalable solutions, and grow into a role where I can lead projects, collaborate with diverse teams, and create meaningful impact in the tech industry
+      </p>
+    </div>
+
+    <div class="card contact-card">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:">tsaisatvik@gmail.com</a></p>
+      <p>LinkedIn: <a href="[Your LinkedIn URL]" target="_blank">https://www.linkedin.com/in/timmaraju-sai-satvik-023b86325/</a></p>
+      </div>
+  </div>
+
+  <footer class="footer">
+    <small>&copy; [Current Year] [Your Name] | Thank You for Visiting!</small>
+  </footer>
+</body>
+</html>
